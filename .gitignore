@@ -1,0 +1,6 @@
+# Local secrets and environment settings
+.env
+
+# Local uploaded files
+/uploads/*
+!/uploads/.gitkeep
